@@ -56,11 +56,16 @@
       ctx.fillStyle = "rgba(0,0,0,1)";
       ctx.fillRect(0, 0, width, height);
 
-      var drawText = function () {
-  ctx.font = "bold 60px Arial";
-  ctx.fillStyle = "lightblue";
+     var drawText = function () {
+  ctx.font = "bold 90px Arial";
+  ctx.fillStyle = "white";
   ctx.textAlign = "center";
-  ctx.fillText("KOCHAM CIE LUSIA", width / 2, height / 2);
+
+  ctx.shadowColor = "lightblue";
+  ctx.shadowBlur = 20;
+
+
+  ctx.fillText("KOCHAM CIE LUSIA", width / 2, height - 120);
 };
       };
 
